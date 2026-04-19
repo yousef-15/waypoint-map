@@ -1,0 +1,127 @@
+.sidenavbar {
+  display: grid;
+  grid-template-rows: 80px 650px 65px;
+  border: 1px solid rgba(220, 220, 220, 0.1);
+  background-color: rgba(235, 237, 240, 1);
+  border-radius: 25px;
+  padding: 15px;
+  margin: 0px 5px 20px;
+}
+
+.Uinfo {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  grid-template-rows: 80px;
+  align-items: center;
+}
+
+.image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #3939c7;
+  overflow: hidden;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.username {
+  color: #3939c7;
+  font-weight: 900;
+}
+
+.email {
+  color: darkgray;
+  font-size: 12px;
+}
+
+.editButton {
+  border-radius: 8px;
+  border: 1px solid rgba(220, 220, 220, 0.4);
+  background: linear-gradient(to right, #3939c7, #8126cf);
+  color: azure;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.waypoints {
+  overflow-y: auto;
+  max-height: 625px;
+}
+
+.waypoints::-webkit-scrollbar {
+  width: 8px;
+  border-radius: 5px;
+}
+
+.waypoints::-webkit-scrollbar-thumb {
+  background-color: #3939c7;
+  border-radius: 5px;
+}
+
+.add-points {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.addpoint {
+  cursor: pointer;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(220, 220, 220, 0.4);
+  background: linear-gradient(to right, #3939c7, #8126cf);
+  font-weight: 900;
+  font-size: 12px;
+  color: azure;
+  height: fit-content;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #3939c7;
+  height: 30px;
+}
+
+.points {
+  border: 1px solid rgba(220, 220, 220, 0.4);
+  background: linear-gradient(to right, #3939c7, #8126cf);
+  color: azure;
+  border-radius: 5px;
+  padding: 8px;
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin: 5px;
+  gap: 10px;
+}
+
+.delete-icon {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.delete-icon:hover {
+  opacity: 1;
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: 100%;
+    height: fit-content;
+  }
+}

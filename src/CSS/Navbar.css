@@ -1,0 +1,56 @@
+.navbar {
+  display: fixed;
+  grid-column-start: 1;
+  grid-column-end: 3;
+  margin: 10px 25px;
+  z-index: 5;
+  border-radius: 15px;
+  padding: 10px;
+  border: 1px solid rgba(220, 220, 220, 0.1);
+  background-color: rgba(235, 237, 240, 1);
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.2);
+  height: fit-content;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 0.1fr;
+  align-items: center;
+  height: fit-content;
+}
+
+.tabs h1 {
+  background: linear-gradient(to right, #3939c7, #8126cf);
+  background-clip: text;
+  color: transparent;
+  margin-left: 20px;
+}
+
+a {
+  text-decoration: none;
+  background: linear-gradient(to right, #3939c7, #8126cf);
+  background-clip: text;
+  color: transparent;
+  cursor: pointer;
+  width: fit-content;
+  padding-bottom: 5px;
+}
+
+a.active {
+  border-bottom: 2px solid #3939c7;
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    height: fit-content;
+    width: fit-content;
+    padding: 10px;
+  }
+
+  .tabs {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+  }
+}
